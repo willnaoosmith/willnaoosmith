@@ -53,12 +53,12 @@
       }
    },
    "RandomStuff": {
-      "FunFactOfTheDay": "If you were to take a taxicab from New York City to Los Angeles, it would cost you $8,325.",
-      "CoolAdviceOfTheDay": "Don't waste food.",
-      "DadJokeOfTheDay": "What do you call a sheep with no legs? A cloud.",
-      "IsTodayChristmas?": "Maybe another time",
-      "IsTodayMyBirthday?": "A long long time ago, in a far far galaxy away, it was",
-      "RandomMemeOfTheDay": "https://i.imgflip.com/b7507y.jpg"
+      "FunFactOfTheDay": "The sperm of a mouse is actually longer than the sperm of an elephant.",
+      "CoolAdviceOfTheDay": "Life is short enough, don't race to the finish.",
+      "DadJokeOfTheDay": "What did the digital clock say to the grandfather clock? Look, no hands!",
+      "IsTodayChristmas?": "I dont know",
+      "IsTodayMyBirthday?": "Yes'nt",
+      "RandomMemeOfTheDay": "https://i.imgflip.com/b78rgf.jpg"
    }
 }
 ```
