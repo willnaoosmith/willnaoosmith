@@ -53,12 +53,12 @@
       }
    },
    "RandomStuff": {
-      "FunFactOfTheDay": "The average lead pencil will draw a line 35 miles long or write approximately 50,000 English words.  More than 2 billion pencils are manufactured each year in the United States. If these were laid end to end they would circle the world nine times.",
-      "CoolAdviceOfTheDay": "Don't always rely on your comforts.",
-      "DadJokeOfTheDay": "Remember, the best angle to approach a problem from is the 'try' angle.",
-      "IsTodayChristmas?": "!Yes",
-      "IsTodayMyBirthday?": "Not quite",
-      "RandomMemeOfTheDay": "https://i.imgflip.com/b7wx4o.jpg"
+      "FunFactOfTheDay": "Ants closely resemble human manners:  When they wake, they stretch & appear to yawn in a human manner before taking up the tasks of the day.",
+      "CoolAdviceOfTheDay": "Try buying a coffee for the creator of a free public API, now and then.",
+      "DadJokeOfTheDay": "This is my step ladder. I never knew my real ladder.",
+      "IsTodayChristmas?": "A long long time ago, in a far far galaxy away, it was",
+      "IsTodayMyBirthday?": "One day",
+      "RandomMemeOfTheDay": "https://i.imgflip.com/b7yx4a.jpg"
    }
 }
 ```
