@@ -53,12 +53,12 @@
       }
    },
    "RandomStuff": {
-      "FunFactOfTheDay": "Ants closely resemble human manners:  When they wake, they stretch & appear to yawn in a human manner before taking up the tasks of the day.",
-      "CoolAdviceOfTheDay": "Try buying a coffee for the creator of a free public API, now and then.",
-      "DadJokeOfTheDay": "This is my step ladder. I never knew my real ladder.",
-      "IsTodayChristmas?": "A long long time ago, in a far far galaxy away, it was",
+      "FunFactOfTheDay": "Kuwait is about 60% male (highest in the world). Latvia is about 54% female (highest in the world).",
+      "CoolAdviceOfTheDay": "Build something out of LEGO.",
+      "DadJokeOfTheDay": "Why did the belt go to prison? He held up a pair of pants!",
+      "IsTodayChristmas?": "Not quite",
       "IsTodayMyBirthday?": "One day",
-      "RandomMemeOfTheDay": "https://i.imgflip.com/b7yx4a.jpg"
+      "RandomMemeOfTheDay": "https://i.imgflip.com/b80rbh.jpg"
    }
 }
 ```
