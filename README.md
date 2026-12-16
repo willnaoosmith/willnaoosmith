@@ -53,12 +53,12 @@
       }
    },
    "RandomStuff": {
-      "FunFactOfTheDay": "It has been estimated that humans use only 10% of their brain.",
-      "CoolAdviceOfTheDay": "When having a clear out, ask yourself if an item has any financial, practical or sentimental value. If not, chuck it.",
-      "DadJokeOfTheDay": "What do you get when you cross a pig and a pineapple? A porky pine",
-      "IsTodayChristmas?": "Maybe",
-      "IsTodayMyBirthday?": "Not quite",
-      "RandomMemeOfTheDay": "https://i.imgflip.com/b871s2.jpg"
+      "FunFactOfTheDay": "Johnny Appleseed planted apples so that people could use apple cider to make alcohol.",
+      "CoolAdviceOfTheDay": "Try to pay at least one person a compliment every day.",
+      "DadJokeOfTheDay": "A farmer had 297 cows, when he rounded them up, he found he had 300",
+      "IsTodayChristmas?": "One day",
+      "IsTodayMyBirthday?": "Not this time",
+      "RandomMemeOfTheDay": "https://i.imgflip.com/b88jhu.jpg"
    }
 }
 ```
