@@ -53,12 +53,12 @@
       }
    },
    "RandomStuff": {
-      "FunFactOfTheDay": "Americans travel 1,144,721,000 miles by air every day",
-      "CoolAdviceOfTheDay": "The person who never made a mistake never made anything.",
-      "DadJokeOfTheDay": "What did the dog say to the two trees? Bark bark.",
+      "FunFactOfTheDay": "Truck driving is the most dangerous occupation by accidental deaths (799 in 2001).",
+      "CoolAdviceOfTheDay": "Don't ever name files or folders using the word 'Final'.",
+      "DadJokeOfTheDay": "My dentist is the best, he even has a little plaque!",
       "IsTodayChristmas?": "Yes'nt",
-      "IsTodayMyBirthday?": "Ask me in one hour",
-      "RandomMemeOfTheDay": "https://i.imgflip.com/b8gdew.jpg"
+      "IsTodayMyBirthday?": "Ask me tomorrow",
+      "RandomMemeOfTheDay": "https://i.imgflip.com/b8i9e4.jpg"
    }
 }
 ```
