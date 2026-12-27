@@ -53,12 +53,12 @@
       }
    },
    "RandomStuff": {
-      "FunFactOfTheDay": "Someone paid $14,000 for the bra worn by Marilyn Monroe in the film 'Some Like It Hot'.",
-      "CoolAdviceOfTheDay": "Don't promise what you can't deliver.",
-      "DadJokeOfTheDay": "How does a French skeleton say hello? Bone-jour.",
-      "IsTodayChristmas?": "Ask me tomorrow",
+      "FunFactOfTheDay": "Odds of being killed by lightening? 1 in 2million/killed in a car crash? 1 in 5,000/killed by falling out of bed? 1 in 2million/killed in a plane crash? 1 in 25 million.",
+      "CoolAdviceOfTheDay": "The best sex is fun.",
+      "DadJokeOfTheDay": "You can't run through a camp site. You can only ran, because it's past tents.",
+      "IsTodayChristmas?": "Ask me in one hour",
       "IsTodayMyBirthday?": "!Yes",
-      "RandomMemeOfTheDay": "https://i.imgflip.com/b8uuo6.jpg"
+      "RandomMemeOfTheDay": "https://i.imgflip.com/b8wgri.jpg"
    }
 }
 ```
