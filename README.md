@@ -53,12 +53,12 @@
       }
    },
    "RandomStuff": {
-      "FunFactOfTheDay": "40,000 Americans are injured by toilets each year.",
-      "CoolAdviceOfTheDay": "Don't put off breaking up with someone when you know you want to. Prolonging the situation only makes it worse.",
-      "DadJokeOfTheDay": "What do you get when you cross a chicken with a skunk? A fowl smell!",
-      "IsTodayChristmas?": "Not this time",
+      "FunFactOfTheDay": "Broccoli and cauliflower are the only vegetables that are flowers.",
+      "CoolAdviceOfTheDay": "Sing in the shower.",
+      "DadJokeOfTheDay": "Is there a hole in your shoe? No… Then how’d you get your foot in it?",
+      "IsTodayChristmas?": "No",
       "IsTodayMyBirthday?": "Ask me in a year",
-      "RandomMemeOfTheDay": "https://i.imgflip.com/b8yc2a.jpg"
+      "RandomMemeOfTheDay": "https://i.imgflip.com/b90es7.jpg"
    }
 }
 ```
