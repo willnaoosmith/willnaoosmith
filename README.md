@@ -53,12 +53,12 @@
       }
    },
    "RandomStuff": {
-      "FunFactOfTheDay": "In eighteenth-century English gambling dens, there was an employee whose only job was to swallow the dice if there was a police raid.",
-      "CoolAdviceOfTheDay": "Sometimes, you just need to say sorry. Even if it's not your fault.",
-      "DadJokeOfTheDay": "What do you call a female snake. misssssssss ",
-      "IsTodayChristmas?": "Ask me in a year",
-      "IsTodayMyBirthday?": "Nope",
-      "RandomMemeOfTheDay": "https://i.imgflip.com/b92hef.jpg"
+      "FunFactOfTheDay": "“Duff” is the decaying organic matter found on a forest floor.",
+      "CoolAdviceOfTheDay": "If it ain't broke don't fix it.",
+      "DadJokeOfTheDay": "How does Darth Vader like his toast? On the dark side.",
+      "IsTodayChristmas?": "Maybe another time",
+      "IsTodayMyBirthday?": "!Yes",
+      "RandomMemeOfTheDay": "https://i.imgflip.com/b94lt4.jpg"
    }
 }
 ```
